@@ -1,0 +1,24 @@
+# Mac System Files
+.DS_Store
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+
+# 🚨 PRIVATE KEYS AND DATABASE FILES (CRITICAL) 🚨
+serviceAccountKey.json
+config.py
+users_db.json
+
+# Ignore extra/old AI models (but KEEP best_food_model.pt)
+best_old.pt
+yolov8n.pt
+
+# Ignore test images to keep repository clean
+*.jpg
+*.jpeg
+*.png
